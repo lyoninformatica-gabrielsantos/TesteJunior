@@ -36,7 +36,7 @@ Sua tarefa é criar o fluxo completo para registrar um novo pedido no sistema:
 - Crie a entidade `Pedido` contendo: `Id`, `CodigoRastreio`, `DescricaoItem` (ex: "Pizza de Calabresa", "Hambúrguer Artesanal") e `ClienteId`.
 - **Regra de Negócio 1:** O `CodigoRastreio` não deve ser enviado no corpo da requisição; ele deve ser gerado automaticamente pela aplicação no momento da criação (use um padrão simples, ex: `PED-{numero aleatório}`).
 - **Regra de Negócio 2:** Um pedido deve, obrigatoriamente, estar vinculado a um Cliente existente. O sistema deve validar isso.
-- Implemente o fluxo completo (Repository, Command, Handler, Controller) seguindo estritamente o padrão de separação de responsabilidades (Clean Architecture).
+- Implemente o fluxo completo (Repository, Command, Handler, Endpoint) seguindo estritamente o mesmo padrão de separação de responsabilidades já usado no fluxo de `Cliente` (Clean Architecture, Minimal API, MediatR).
 - Disponibilize o endpoint `POST /pedidos`.
 
 ## Entrega
