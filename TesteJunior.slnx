@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TesteJunior.API/TesteJunior.API.csproj" />
+    <Project Path="src/TesteJunior.Application/TesteJunior.Application.csproj" />
+    <Project Path="src/TesteJunior.Domain/TesteJunior.Domain.csproj" />
+    <Project Path="src/TesteJunior.Infrastructure/TesteJunior.Infrastructure.csproj" />
+  </Folder>
+</Solution>
