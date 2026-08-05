@@ -27,5 +27,6 @@ if (app.Environment.IsDevelopment())
 app.UseHttpsRedirection();
 
 app.MapClienteEndpoints();
+app.MapPedidoEndpoints();
 
 app.Run();
